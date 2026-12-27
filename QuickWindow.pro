@@ -51,4 +51,5 @@ OTHER_FILES += build.sh \
                content/qt5/Window.qml \
                content/qt6/Window.qml \
                .azure-pipelines.yml \
+               .github/workflows/build.yml \
                .appveyor.yml \
